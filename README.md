@@ -97,7 +97,7 @@ interested in:
 | **ArkaraDrive** | Multi-account cloud storage aggregator with unified file management. | React • Hono • Cloudflare Workers • Drizzle |
 | [**Arkara Wealth**](https://arkara.web.id/) | Personal finance management application with CI/CD and cloud deployment. | Flutter • SQLite • Cloudflare |
 | **MidnightOps** | Retro-inspired coding survival game with an interactive engineering console. | Next.js • React • TypeScript • R3F |
-| **PrismTech**(https://www.npmjs.com/package/@arkara-biz/prismcode) | Collaborative software development and digital product engineering. |Next.js • React • Nest.js • Zustand • Prisma • Framer Motion • PostgreSQL |
+| [**PrismTech**](https://www.npmjs.com/package/@arkara-biz/prismcode) | Collaborative software development and digital product engineering. |Next.js • React • Nest.js • Zustand • Prisma • Framer Motion • PostgreSQL |
 
 </div>
 
